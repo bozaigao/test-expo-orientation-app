@@ -1,0 +1,14 @@
+{
+    "ios": {
+        "appId": 29864,
+        "appKey": "OZ-eiV_ElyE6TI82803OeFtN"
+    },
+    "android": {
+        "appId": 29413,
+        "appKey": "vdZWPXU6eyaPE6Avk96-YvwK"
+    },
+    "harmony": {
+        "appId": 29140,
+        "appKey": "JLklGflGIRbY-cMebjQwm1J1"
+    }
+}
